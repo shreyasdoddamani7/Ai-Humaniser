@@ -1,0 +1,8 @@
+Requirements:
+1. Streamlit
+2. Google-generativeai
+3. Google-genai
+4. Faiss
+5. Pypdf
+6. Python-docx
+7. Python-dotenv
